@@ -1,0 +1,15 @@
+.container {
+  text-align: center;
+}
+
+.title {
+  margin-bottom: 1.5rem;
+}
+
+.container :global(.leaflet-container) {
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba (0, 0, 0, 0.5);
+  border: 1px solid #444;
+  height: 50vh;
+  width: 100%;
+}
